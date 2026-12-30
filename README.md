@@ -2,7 +2,7 @@
 
 An AI-powered career copilot that parses PDF resumes, scores them against target job descriptions using **Llama 3.3 70B (Groq)**, highlights matched and missing ATS keywords, generates tailored resume bullets, and tracks application statuses with automated 7-day follow-up reminders.
 
-- **Live Web App (Vercel):** https://YOUR_VERCEL_URL.vercel.app
+- **Live Web App (Vercel):** https://jobpulse-ai-tracker-7eb93ujhf-anjuhs.vercel.app/
 - **Backend API Docs (Render):** [https://jobpulse-ai-tracker.onrender.com/docs](https://jobpulse-ai-tracker.onrender.com/docs)
 
 ## Tech Stack
